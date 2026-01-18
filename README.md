@@ -9,7 +9,7 @@ How they are made?
 
 - starts as a software bug (code)
 
-- This bug is unknown and undetectable
+- This bug is unknown and undetectable at the time
 
 - An attacker discovers said bug
 
@@ -27,14 +27,14 @@ How are they detected?
 
 -Alerts will trigger and analyst will investigate
 
--Patterns will emerge and will the root cause 
+-Patterns will emerge and will reveal the root cause 
 
 -Once the vulnerability is confirmed a patch will get pushed out 
 
 Essentially they are detected by behavior because as analyst we can't match what we have never seen before.
 
 How are they destroyed?
-Once an exploit is contained we can get the root cause fixed and narrowed meaning we find the code and fix the flaws. Systems will be updated and new indicators of comprompise will be added to our defensive arsenal for next time. This attack now becomes obsolete and the zero day becomes a not today (bad joke).
+Once an exploit is contained we can get the root cause fixed and narrowed meaning we find the code and fix the flaws. Systems will be updated and new indicators of compromise will be added to our defensive arsenal for next time. This attack now becomes obsolete and the zero day becomes a not today (bad joke).
 
 Real zero day attacks and damage:
 
@@ -46,5 +46,34 @@ Real zero day attacks and damage:
 
 -Petya/NotPetya (2017): Masquerading as ransomware, this attack caused widespread damage and data loss. It resulted in over $10 billion worth of global damage.
 
+Real Environment Tools for Zero-Day Exploits Detection:
+
+• EDR / XDR (CrowdStrike, SentinelOne, Microsoft Defender)
+Detects abnormal process execution, memory abuse, privilege escalation, and lateral movement.
+
+• SIEM Platforms (Splunk, Elastic, Microsoft Sentinel)
+Correlates logs across endpoints, servers, and networks to surface unknown attack patterns.
+
+• User & Entity Behavior Analytics (UEBA)
+Identifies users or systems behaving outside established baselines.
+
+• Memory Forensics (Volatility)
+Exposes fileless malware and in-memory exploitation invisible to disk-based scans.
+
+• Sandboxing & Detonation (Cuckoo Sandbox, Falcon Sandbox)
+Safely executes unknown binaries to observe malicious behavior.
+
+• Network Traffic Analysis (Zeek, Suricata)
+Detects anomalous network flows, lateral movement, and command-and-control activity.
+
+• Threat Hunting Platforms
+Enables hypothesis-driven investigation when no alerts or signatures exist.
+
+• Deception Technologies / Honeypots (Cowrie, T-Pot)
+Forces attackers to reveal tactics by interacting with decoy systems.
+
+• MITRE ATT&CK Framework
+Maps unknown exploits to known adversary tactics and techniques for faster response.
+
 The Lesson? 
-Those attacks taught us that cybersecurity is not about stopping every breach, but about surviving the ones that are guaranteed to happen. Code Red and SQL Slammer proved that automation and speed turn small bugs into global events, while WannaCry and NotPetya showed that unpatched systems, flat networks, and leaked nation-state tools can cause damage on the scale of natural disasters. We now know that prevention alone is a fantasy at internet scale real security comes from rapid patching, network segmentation, behavior based detection, and assuming compromise as a design principle. Awareness today means treating software like a living battlefield: systems must be monitored continuously, updates must be ruthless and fast, and resilience matters more than perfection. The core lesson is simple complex systems fail, attackers move faster than humans, and the organizations that survive are the ones built to absorb shock, adapt instantly, and keep operating while under attack.Those attackers thought in terms of scale, reuse, and inevitability hit once, spread everywhere, move faster than response so we beat them by thinking like engineers of failure designing systems that expect compromise, limit blast radius, and turn abnormal behavior into an early warning instead of a catastrophe.
+Those attacks taught us that cybersecurity is not about stopping every breach, but about surviving the ones that are guaranteed to happen. Code Red and SQL Slammer proved that automation and speed turn small bugs into global events, while WannaCry and NotPetya showed that unpatched systems, flat networks, and leaked nation-state tools can cause damage on the scale of natural disasters. We now know that prevention alone is a fantasy at internet scale real security comes from rapid patching, network segmentation, behavior based detection, and assuming compromise as a design principle. Awareness today means treating software like a living battlefield systems must be monitored continuously, updates must be ruthless and fast, and resilience matters more than perfection. The core lesson is simple complex systems fail, attackers move faster than humans, and the organizations that survive are the ones built to absorb shock, adapt instantly, and keep operating while under attack. Those attackers thought in terms of scale, reuse, and inevitability hit once, spread everywhere, move faster than response so we beat them by thinking like engineers of failure designing systems that expect compromise, limit blast radius, and turn abnormal behavior into an early warning instead of a catastrophe.
